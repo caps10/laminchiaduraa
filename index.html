@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantacalcio Board</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon.png">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Superiore -->
+        <div class="header-top">
+            <div class="header-field">
+                <span class="label">SQUADRA</span>
+                <span class="value">laminchiadura</span>
+            </div>
+            <div class="header-field">
+                <span class="label">PRESIDENTE</span>
+                <span class="value">caps</span>
+            </div>
+        </div>
+
+        <!-- Titolo Classic e Budget -->
+        <div class="title-budget-container">
+            <h1 class="main-title">CLASSIC</h1>
+            <div class="budget-box">
+                <span class="budget-label">BUDGET</span>
+                <div class="budget-value" id="budgetValue">1000</div>
+            </div>
+        </div>
+
+        <!-- Tabella Principale -->
+        <table class="calcio-table">
+            <thead>
+                <tr>
+                    <th style="width: 10%;">#</th>
+                    <th style="width: 50%;">CALCIATORE</th>
+                    <th style="width: 25%;">SQUADRA</th>
+                    <th style="width: 15%;">COSTO</th>
+                </tr>
+            </thead>
+
+            <!-- PORTIERI -->
+            <tbody class="section-portieri">
+                <tr class="section-header"><td colspan="4">PORTIERI</td></tr>
+                <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>2</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>3</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+            </tbody>
+
+            <!-- DIFENSORI -->
+            <tbody class="section-difensori">
+                <tr class="section-header"><td colspan="4">DIFENSORI</td></tr>
+                <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>2</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>3</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>4</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>5</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>6</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>7</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>8</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+            </tbody>
+
+            <!-- CENTROCAMPISTI -->
+            <tbody class="section-centrocampisti">
+                <tr class="section-header"><td colspan="4">CENTROCAMPISTI</td></tr>
+                <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>2</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>3</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>4</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>5</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>6</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>7</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>8</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+            </tbody>
+
+            <!-- ATTACCANTI -->
+            <tbody class="section-attaccanti">
+                <tr class="section-header"><td colspan="4">ATTACCANTI</td></tr>
+                <tr><td>1</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>2</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>3</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>4</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>5</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+                <tr><td>6</td><td><input type="text"></td><td><input type="text"></td><td><input type="number" class="cost-input" min="1" max="1000"></td></tr>
+            </tbody>
+        </table>
+
+        <!-- Footer con Bottone Fantacalcio -->
+        <div class="footer">
+            <button id="btnFantacalcio" class="fanta-button">FANTACALCIO ®</button>
+            <div class="credits">Created by Bizzanelli Matteo</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+:root {
+    --bg-blue: #0d47a1;
+    --table-header-blue: #0277bd;
+    --portieri: #ff9100;
+    --difensori: #4caf50;
+    --centrocampisti: #0091ea;
+    --attaccanti: #dd2c00;
+}
+
+body {
+    background-color: var(--bg-blue);
+    font-family: 'Arial Black', Gadget, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--bg-blue);
+    padding: 10px;
+}
+
+/* Header */
+.header-top {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.header-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-field .label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.header-field .value {
+    background-color: white;
+    color: black;
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-size: 16px;
+    min-width: 150px;
+    text-align: center;
+}
+
+/* Titolo e Budget Box */
+.title-budget-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.main-title {
+    font-style: italic;
+    font-size: 42px;
+    margin: 0;
+    text-shadow: 2px 2px black;
+}
+
+.budget-box {
+    background-color: #f5f5f5;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.3);
+    min-width: 120px;
+}
+
+.budget-label {
+    font-size: 12px;
+    display: block;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.budget-value {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Tabella */
+.calcio-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+}
+
+.calcio-table th {
+    background-color: var(--table-header-blue);
+    color: white;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Stile base per le barre dei ruoli */
+.section-header td {
+    text-align: center;
+    color: white; /* Testo bianco */
+    font-weight: 900; /* Super grassetto */
+    font-size: 18px;
+    letter-spacing: 2px;
+    padding: 10px;
+    text-transform: uppercase;
+    border: none;
+}
+
+/* Colore di sfondo totale per tutta la linea di ogni ruolo */
+.section-portieri .section-header td { 
+    background-color: #ff9100 !important; /* Arancione totale */
+}
+
+.section-difensori .section-header td { 
+    background-color: #4caf50 !important; /* Verde totale */
+}
+
+.section-centrocampisti .section-header td { 
+    background-color: #0091ea !important; /* Blu totale */
+}
+
+.section-attaccanti .section-header td { 
+    background-color: #dd2c00 !important; /* Rosso totale */
+}
+
+
+.calcio-table td {
+    border: 1px solid #ccc;
+    text-align: center;
+    padding: 0;
+}
+
+.calcio-table td:first-child {
+    font-weight: bold;
+    background-color: #f0f0f0;
+}
+
+/* Input Fields */
+input[type="text"], input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    padding: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+input:focus {
+    outline: 2px solid var(--table-header-blue);
+}
+
+/* Rimuove freccette standard del numero */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Footer & Button */
+.footer {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.fanta-button {
+    background: none;
+    border: 3px solid white;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+    text-shadow: 2px 2px rgba(0,0,0,0.5);
+    transition: transform 0.1s ease;
+}
+
+.fanta-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.fanta-button:active {
+    transform: scale(0.95);
+}
+
+.credits {
+    font-size: 12px;
+    opacity: 0.7;
+}
